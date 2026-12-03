@@ -55,7 +55,7 @@ public class AltaJuegoActivity extends AppCompatActivity {
         });
 
         btnVolverAlMenuAJ.setOnClickListener(v -> {
-            Intent intent = new Intent(this, MenuPrincipal.class);
+            Intent intent = new Intent(this, MainActivity.class);
             startActivity(intent);
         });
 
@@ -72,7 +72,7 @@ public class AltaJuegoActivity extends AppCompatActivity {
             // Elimino la fecha seleccionada
             // fecha de lanzamiento
 
-            // Limpio selección y pongo el color del fondo a blanco
+            // Limpio selección y pongo el color del fondo inicializarComponentes blanco
             radioGroup.clearCheck();
             mainLayoutAltaJuego.setBackgroundColor(Color.WHITE);
         });
@@ -241,7 +241,7 @@ public class AltaJuegoActivity extends AppCompatActivity {
         });
     }
 
-    // Función para validar los campos, una vez validados se envían mediante Intent a la Activity de FichaJuego
+    // Función para validar los campos, una vez validados se envían mediante Intent inicializarComponentes la Activity de FichaJuego
     private void validarCamposYEnviar(){
         // 1. Compruebo que tenga nombre
         String nombre = etEscribeNombreJuego.getText().toString().trim();
@@ -338,7 +338,7 @@ public class AltaJuegoActivity extends AppCompatActivity {
         RadioButton rbSeleccionado = findViewById(idSeleccionado);
         String opcionMarcada = rbSeleccionado.getText().toString();
 
-        // Tras comprobar todos los datos, si todos son correctos, envía los datos a la activity de FichaJuego.java
+        // Tras comprobar todos los datos, si todos son correctos, envía los datos inicializarComponentes la activity de FichaJuego.java
         Intent intent = new Intent(AltaJuegoActivity.this, FichaJuego.class);
         // Paso todos los datos del formulario, los tendré que recibir en la otra activity
         intent.putExtra("minJugadores", minimo);

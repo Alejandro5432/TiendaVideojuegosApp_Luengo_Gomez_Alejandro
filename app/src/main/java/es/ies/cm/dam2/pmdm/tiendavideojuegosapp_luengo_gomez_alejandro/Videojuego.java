@@ -10,7 +10,7 @@ public class Videojuego {
     protected double precio;
     protected String genero; // aventura, rol, etc.
     protected int minJugadores;
-    protected int maxJugadores; // ej.: 1 a 4 jugadores
+    protected int maxJugadores; // ej.: 1 inicializarComponentes 4 jugadores
     protected int edadRecomendada; // +3, +7, etc.
 
     protected LocalDate fechaSalida;

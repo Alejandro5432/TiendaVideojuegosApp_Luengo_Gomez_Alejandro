@@ -1,5 +1,5 @@
 <resources>
-    <!-- activity_main.xml -->
+    <!-- juegos_comprados.xml -->
     <string name="app_name">TiendaVideojuegosApp_Luengo_Gomez_Alejandro</string>
     <string name="nombreAutor">Creado por Alejandro Luengo Gómez</string>
     <string name="btnBuyTexto">Comprar</string>
@@ -30,7 +30,7 @@
     <string name="etPlataformas">Introduzca las plataformas en las que \nestá disponible el juego</string>
     <string name="btnFechaLanzamiento">Pulse para seleccionar la fecha de lanzamiento</string>
 
-    <!-- menu_principal.xml -->
+    <!-- activity_main.xml -->
     <string name="btnIrMainActivity"> Ir a la pantalla principal </string>
     <string name="btnIrAltaJuegos"> Ir a la pantalla de alta de juegos </string>
     <string name="btnIrEstadoJuegos"> Ir a la pantalla de estado de juegos </string>
@@ -38,6 +38,14 @@
 
     <!-- ficha_juego.xml -->
     <string name="btnEnviar"> Enviar datos</string>
+
+    <!-- jugador.xml -->
+    <string name="tvAsistenciaTorneo">Ficha de asistencia al torneo</string>
+    <string name="btnConfirmarUsuario"> Confirmar usuario</string>
+    <string name="etNombreJugador">Escriba aquí su nombre y sus apellidos.</string>
+
+    <!-- confirmar_asistencia -->
+    <string name="a"></string>
 
     <!-- Texto compartido con los botones de retorno al menú principal -->
     <string name="btnVolverAlMenu">Regresar al Menú Principal</string>
