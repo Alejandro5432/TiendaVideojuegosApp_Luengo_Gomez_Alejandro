@@ -7,10 +7,7 @@ import android.widget.Button;
 import androidx.appcompat.app.AppCompatActivity;
 
 public class MenuPrincipal extends AppCompatActivity {
-    private Button btnIrMainActivity;
-    private Button btnIrFichaJuego;
-    private Button btnIrAltaJuego;
-
+    private Button btnIrMainActivity, btnIrFichaJuego, btnIrAltaJuego;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {

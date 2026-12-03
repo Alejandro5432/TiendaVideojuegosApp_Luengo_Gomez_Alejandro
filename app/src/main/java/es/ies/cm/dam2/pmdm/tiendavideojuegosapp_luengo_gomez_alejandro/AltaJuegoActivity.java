@@ -23,35 +23,15 @@ import java.util.Locale;
 
 public class AltaJuegoActivity extends AppCompatActivity {
     // Clase de la práctica 4, introducir lo de la práctica 2 y 3 aquí más lo anotado en el txt
-    private final TextView tvMinJugadores = findViewById(R.id.tvMinJugadores);
-    private final TextView tvMaxJugadores = findViewById(R.id.tvMaxJugadores);
-    private final TextView tvMostrarNombreJuego = findViewById(R.id.tvMostrarNombreJuego);
-    private final Button btnMasJugadoresMin = findViewById(R.id.btnMasJugadoresMin);
-    private final Button btnMenosJugadoresMin = findViewById(R.id.btnMenosJugadoresMin);
-    private final Button btnMasJugadoresMax = findViewById(R.id.btnMasJugadoresMax);
-    private final Button btnMenosJugadoresMax = findViewById(R.id.btnMenosJugadoresMax);
-    private final Button btnCopiarNombreJuego = findViewById(R.id.btnCopiarNombreJuego);
-    private final Button btnFechaLanzamiento = findViewById(R.id.btnFechaLanzamiento);
-    private final Button btnVolverAlMenuAJ = findViewById(R.id.btnVolverAlMenuAJ);
-    private final Button btnEnviar = findViewById(R.id.btnEnviar);
-    private final Button btnResetearCampos = findViewById(R.id.btnResetearCampos);
-    private final EditText etEscribeNombreJuego = findViewById(R.id.etEscribeNombreJuego);
-    private final EditText etPrecio = findViewById(R.id.etPrecio);
-    private final EditText etPlataformas = findViewById(R.id.etPlataformas);
-    private int contadorMinJugadores = 1;
-    private int contadorMaxJugadores = 1;
-    private final TextView tvDificultadIncorrecta = findViewById(R.id.tvDificultadIncorrecta);
-    private final EditText etDificultadJuego = findViewById(R.id.etDificultadJuego);
-    private final RadioGroup radioGroup = findViewById(R.id.RadioGroup);
-    private final RadioButton rbNuevo = findViewById(R.id.rbNuevo);
-    private final RadioButton rbSegundaMano = findViewById(R.id.rbSegundaMano);
-    private final RadioButton rbAlquilado = findViewById(R.id.rbAlquilado);
-
-    private final Spinner spGenero = findViewById(R.id.spGenero);
-    private final Spinner spEdadRecomendada = findViewById(R.id.spEdadRecomendada);
-    private String fechaLanzamiento = "";
-    private final String dificultadIncorrecta = getString(R.string.tvDificultadIncorrecta);
-    private final View mainLayoutAltaJuego = findViewById(R.id.mainLayoutAltaJuego);
+    private  TextView tvMinJugadores, tvMaxJugadores, tvMostrarNombreJuego, tvDificultadIncorrecta;
+    private  Button btnMasJugadoresMin, btnMenosJugadoresMin, btnMasJugadoresMax, btnMenosJugadoresMax, btnCopiarNombreJuego, btnFechaLanzamiento, btnVolverAlMenuAJ, btnEnviar, btnResetearCampos;
+    private  EditText etPrecio, etPlataformas, etDificultadJuego, etEscribeNombreJuego;
+    private  RadioGroup radioGroup;
+    private  RadioButton rbNuevo, rbAlquilado, rbSegundaMano;
+    private  Spinner spGenero, spEdadRecomendada;
+    private String fechaLanzamiento = "", dificultadIncorrecta;
+    private int contadorMaxJugadores = 1, contadorMinJugadores = 1;
+    private  View mainLayoutAltaJuego;
 
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
@@ -108,7 +88,31 @@ public class AltaJuegoActivity extends AppCompatActivity {
     }
 
     private void inicializarComponentes(){
-
+        tvMinJugadores = findViewById(R.id.tvMinJugadores);
+        tvMaxJugadores = findViewById(R.id.tvMaxJugadores);
+        tvMostrarNombreJuego = findViewById(R.id.tvMostrarNombreJuego);
+        tvDificultadIncorrecta = findViewById(R.id.tvDificultadIncorrecta);
+        btnMasJugadoresMin = findViewById(R.id.btnMasJugadoresMin);
+        btnMenosJugadoresMin = findViewById(R.id.btnMenosJugadoresMin);
+        btnMasJugadoresMax = findViewById(R.id.btnMasJugadoresMax);
+        btnMenosJugadoresMax = findViewById(R.id.btnMenosJugadoresMax);
+        btnCopiarNombreJuego = findViewById(R.id.btnCopiarNombreJuego);
+        btnFechaLanzamiento = findViewById(R.id.btnFechaLanzamiento);
+        btnVolverAlMenuAJ = findViewById(R.id.btnVolverAlMenuAJ);
+        btnEnviar = findViewById(R.id.btnEnviar);
+        btnResetearCampos = findViewById(R.id.btnResetearCampos);
+        etEscribeNombreJuego = findViewById(R.id.etEscribeNombreJuego);
+        etPrecio = findViewById(R.id.etPrecio);
+        etPlataformas = findViewById(R.id.etPlataformas);
+        etDificultadJuego = findViewById(R.id.etDificultadJuego);
+        radioGroup = findViewById(R.id.RadioGroup);
+        rbNuevo = findViewById(R.id.rbNuevo);
+        rbSegundaMano = findViewById(R.id.rbSegundaMano);
+        rbAlquilado = findViewById(R.id.rbAlquilado);
+        spGenero = findViewById(R.id.spGenero);
+        spEdadRecomendada = findViewById(R.id.spEdadRecomendada);
+        dificultadIncorrecta = getString(R.string.tvDificultadIncorrecta);
+        mainLayoutAltaJuego = findViewById(R.id.mainLayoutAltaJuego);
     }
 
     private void seleccionarNumJugadores(){

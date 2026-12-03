@@ -9,11 +9,8 @@ import androidx.appcompat.app.AppCompatActivity;
 public class MainActivity extends AppCompatActivity {
     // Declaro las variables
     private EditText etContadorJuegosComprados;
-    private Button btnCheck;
-    private Button btnReset;
+    private Button btnCheck, btnReset, btnVolverAlMenuMa;
     private int contadorClicks = 0;
-    private final Button btnVolverAlMenuMa = findViewById(R.id.btnVolverAlMenuMA);
-
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -24,6 +21,7 @@ public class MainActivity extends AppCompatActivity {
         etContadorJuegosComprados = findViewById(R.id.etContadorJuegosComprados);
         btnCheck = findViewById(R.id.btnCheck);
         btnReset = findViewById(R.id.btnReset);
+        btnVolverAlMenuMa = findViewById(R.id.btnVolverAlMenuMA);
 
         // Incremento el contador al hacer clic
         btnCheck.setOnClickListener(v-> {
@@ -36,7 +34,7 @@ public class MainActivity extends AppCompatActivity {
             contadorClicks = 0;
             etContadorJuegosComprados.setText(String.valueOf(contadorClicks));
         });
-
+        // Regresar al menú principal
         btnVolverAlMenuMa.setOnClickListener(v -> {
             Intent intent = new Intent(this, MenuPrincipal.class);
             startActivity(intent);
